@@ -1,4 +1,4 @@
-### 📌 Introdução
+### Introdução
 
 Bem-vindo à wiki da PizzaFlow API!
 
