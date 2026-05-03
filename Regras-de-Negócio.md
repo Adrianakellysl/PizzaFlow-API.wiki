@@ -1,5 +1,3 @@
-## 2. Regras de Negócio
-
 ### Autenticação e Autorização
 - `POST /api/login` aceita `email` e `senha` em JSON.
 - Requisições sem `Content-Type: application/json` devem ser rejeitadas.
