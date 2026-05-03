@@ -15,7 +15,7 @@ Este documento especifica os casos de teste automatizados para a API. Ele cobre 
 
 ## 2. Especificação de Design de Teste
 
-### 🎯 Funcionalidades a Serem Testadas
+### Funcionalidades a Serem Testadas
 - `POST /api/login`: Geração de token JWT mediante credenciais válidas.
 - **Rotas protegidas `/api/pedidos`**: Validação da obrigatoriedade e validade do token Bearer.
 - `POST /api/pedidos`: Criação de pedido com cálculo dinâmico do valor total baseado no cardápio.
@@ -24,7 +24,7 @@ Este documento especifica os casos de teste automatizados para a API. Ele cobre 
 - `PATCH /api/pedidos/:id/status`: Regras rigorosas de transição de status (`recebido` -> `preparando` -> `pronto` -> `entregue`).
 - `DELETE /api/pedidos/:id`: Cancelamento restrito a pedidos com status "recebido".
 
-### ⚙️ Condições de Teste (Pré-requisitos globais)
+### Condições de Teste (Pré-requisitos globais)
 - O banco de dados em memória deve ser limpo/resetado antes de cada cenário de teste para garantir total isolamento.
 - Para testes de rotas protegidas, um token de autenticação válido deve ser injetado nos *headers* das requisições.
 
