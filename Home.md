@@ -4,21 +4,25 @@
 O PizzaFlow API é um sistema backend desenvolvido para gerenciar pedidos de uma pizzaria, permitindo o controle completo do ciclo de vida dos pedidos, desde a criação até a entrega.
 O sistema foi projetado com foco em simplicidade, validação de regras de negócio e qualidade de software, sendo ideal para demonstrar práticas de testes em APIs REST.
 
+---
 ### Problema a ser resolvido
 
 O projeto resolve a falta de um backend leve e testável para gerenciar pedidos em tempo real, autenticar usuários e controlar o fluxo de preparo até entrega, permitindo um ambiente confiável para validar regras de negócio antes de integrar com sistemas de front-end ou plataformas de delivery.
+--
 
 ### Valor para o negócio
 - Reduz risco de falhas em processos críticos de pedido e entrega.
 - Garante consistência nos cálculos de total e status do pedido.
 - Permite validação rápida de regras de autenticação e autorização.
 - Facilita a elaboração de pipelines de QA e testes de integração.
+---
 
 ### Público-alvo
 - Profissionais de QA
 - Desenvolvedores backend
 - Recrutadores técnicos
 - Estudantes de testes de software
+---
 
 ### Escopo do Produto
 
@@ -34,6 +38,7 @@ Não inclui:
 - Interface de usuário
 - Processamento de pagamento
 - Integrações com serviços externos de entrega
+---
 
 ### Critérios de sucesso
 - Fluxos de criação, atualização e exclusão de pedidos executam sem erros críticos.
