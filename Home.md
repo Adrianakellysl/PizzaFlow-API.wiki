@@ -10,5 +10,3 @@ Ao longo desta documentação, você encontrará:
 - Exemplos de requisições e respostas  
 
 A API foi projetada para ser simples, mas com regras bem definidas, permitindo simular cenários reais de um sistema de pedidos e aplicar boas práticas de QA, como validações rigorosas, testes automatizados e documentação clara.
-
-Este projeto também serve como base para evolução futura, podendo ser integrado a um frontend ou adaptado para uso com banco de dados real.
