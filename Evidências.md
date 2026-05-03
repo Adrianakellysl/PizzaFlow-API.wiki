@@ -23,3 +23,7 @@
 
 ### CT-CONSULTAR-PEDIDO-015 -  Pedido inexistente  
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/1826d30f-fe75-4480-b0a5-1c40e48a0df1" />
+
+
+## Relatório com Mochawesome
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/801b51e8-f8cc-41eb-be30-307fcd100fab" />
