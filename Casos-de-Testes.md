@@ -25,7 +25,6 @@ Este documento especifica os casos de teste automatizados para a API. Ele cobre 
 - `DELETE /api/pedidos/:id`: Cancelamento restrito a pedidos com status "recebido".
 
 ### Condições de Teste (Pré-requisitos globais)
-- O banco de dados em memória deve ser limpo/resetado antes de cada cenário de teste para garantir total isolamento.
 - Para testes de rotas protegidas, um token de autenticação válido deve ser injetado nos *headers* das requisições.
 
 ---
