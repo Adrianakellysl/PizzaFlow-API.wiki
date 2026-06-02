@@ -18,7 +18,7 @@
 
 ### Edição de pedido
 - `PUT /api/pedidos/:id` aceita `cliente` e `itens`.
-- Pedido com status `entregue` não pode ser alterado.
+- Apenas pedido com status `recebido` pode ser alterado.
 - Tipos incorretos em `itens` ou `quantidade` retornam `400`.
 - `id` inválido retorna `400`; pedido inexistente retorna `404`.
 
