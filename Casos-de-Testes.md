@@ -77,7 +77,7 @@ Este documento especifica os casos de teste automatizados para a API. Ele cobre 
 
 | ID | Prioridade | Objetivo | Entradas / Passos | Resultado Esperado |
 |---|---|---|---|---|
-| CT-ORD-014 | Alta | Validar atualização de pedido antes da entrega | Atualizar itens do pedido | Status `200` e total recalculado |
+| CT-ORD-014 | Alta | Validar atualização de pedido com status recebido | Atualizar itens do pedido | Status `200` e total recalculado |
 | CT-ORD-015 | Alta | Validar bloqueio de edição após entrega | Atualizar pedido entregue | Status `400` |
 | CT-ORD-016 | Média | Validar obrigatoriedade do cliente na atualização | Atualizar sem cliente | Status `400` |
 | CT-ORD-017 | Média | Validar rejeição de quantidade inválida na atualização | Atualizar item com quantidade zero | Status `400` |
